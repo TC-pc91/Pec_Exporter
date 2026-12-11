@@ -16,6 +16,8 @@ Strumento da riga di comando (interfaccia interattiva in italiano) per **analizz
 
 Il codice è stato sviluppato con il **supporto di un assistente AI (Google Gemini)**: parti della stesura e del refactoring sono state generate/assistite dall'AI, poi **riviste, corrette e testate dall'autore**. Non ci sono "firme" dell'AI nel codice stesso; questa sezione è la dichiarazione di uso.
 
+Mistral Vibe è stato utilizzato per il solo push su Github.
+
 ## Compatibilità: qualsiasi fornitore, non solo PosteCert
 
 Il tool **funziona con qualsiasi fornitore PEC e, in generale, con qualsiasi casella email che supporti IMAP su TLS** — non solo PosteCert. Nel codice non c'è nulla vincolato a un gestore specifico: scegliendo **"Inserisci una nuova casella"** il programma chiede **server IMAP, porta e indirizzo email** e usa comandi IMAP standard.
