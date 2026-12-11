@@ -1,0 +1,33 @@
+[package]
+name = "pec_exporter"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.104"
+chrono = "0.4.45"
+console = "0.16.6"
+dialoguer = "0.12.0"
+fs2 = "0.4.3"
+governor = "0.10.4"
+hex = "0.4.3"
+imap = "2.4.1"
+mailparse = "0.18.0"
+native-tls = "0.2.18"
+regex = "1.13.1"
+rusqlite = { version = "0.40.2", features = ["bundled"] }
+sha2 = "0.11.1"
+tokio = { version = "1.53.3", features = ["full"] }
+tokio-retry = "0.3.2"
+unicode-segmentation = "1.13.3"
+
+[build-dependencies]
+winres = "0.1.12"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61.2", features = ["Win32_Foundation", "Win32_System_Console"] }
+
+[profile.release]
+strip = true      # Rimuove i simboli di debug dal binario finale
+opt-level = "z"   # Ottimizza per la dimensione del file invece che solo per la velocità
+lto = true        # Link Time Optimization (rende il file più snello)

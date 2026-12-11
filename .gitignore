@@ -1,0 +1,5 @@
+/target
+*.log
+*.sqlite3
+*.exe
+*.lnk
